@@ -1,0 +1,74 @@
+body {
+  margin: 0;
+  font-family: 'Times New Roman', Times, serif;
+  background-image: url("/Users/pranavikamada/Steinbeis/for portfolio/expense tracker/images/background1.jpeg");
+  background-size: cover;        /* makes it fill screen */
+  background-position: center;   /* centers image */
+  background-repeat: no-repeat;  /* prevents repeating */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh; 
+}
+/* body { background: red; } */
+
+
+.container {
+  background: #d0e6fd;
+  width: 400px;
+  max-width: 95%;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+h1 {
+  text-align: center;
+}
+
+.expense-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input, select, button {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+button {
+  background: #0056b3;
+  color: white;
+  cursor: pointer;
+  border: none;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px;
+  margin-bottom: 8px;
+  background: white;
+  border-radius: 5px;
+}
+
+.delete-btn {
+  background: red;
+  color: white;
+  border: none;
+  padding: 5px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+}
